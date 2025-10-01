@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #0d0d1a, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+h1 {
+  position: absolute;
+  bottom: 50px;
+  font-size: 3rem;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  text-shadow: 0 0 20px #ff007f, 0 0 40px #ff007f;
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
